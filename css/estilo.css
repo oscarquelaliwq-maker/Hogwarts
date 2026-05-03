@@ -1,0 +1,213 @@
+body{
+    background: linear-gradient(to right, rgb(60, 60, 221), rgb(150, 47, 182));/*mezcla de dos colores, y el to right es muy importante para esto*/
+    color: white;
+}
+.padre{
+    background-color: gray;
+}
+header{
+    background-color: rgb(44, 33, 73);
+    display: flex;/*centreando todo*/
+    flex-direction: column;
+    align-items: center;/*centra horizontal*/
+    justify-content: center;/*lo mismo pero en vertical*/
+    padding: 20px;
+}
+header h1{
+    font-family: 'Cinzel', serif;
+    font-size: 50px;
+    color: gold;
+    margin: 0px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+    text-transform: uppercase;
+}
+.nav{
+    text-align: center;
+    margin-top: 15px;
+}
+.nav a{
+    background-color: rgb(28, 31, 53);
+    color: white;
+    display: inline-block;/*convierte el link en una caja*/
+    padding: 10px 20px; 
+    margin: 5px; /*espacio entre botones*/
+    text-decoration: none;
+    border-radius: 8px; /*bordes redondeados*/
+    font-weight: bold;
+    transition: 0.3s;/*una pequeña transicion para darle mas estilo*/
+}
+.nav a:hover{
+    background-color: gold;
+    color: black;
+}
+section{
+  background-color: #1e293b;
+  color: white;
+  padding: 25px;
+  margin: 30px auto;
+  width: 80%;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+section h2{
+  text-align: center;
+  font-size: 32px;
+  color: gold;
+  margin-bottom: 20px;
+  font-family: 'Cinzel', serif;
+}
+section h3{
+  text-align: center;
+  font-size: 26px;
+  color: gold;
+  margin: 20px 0;
+  position: relative;
+}
+section h3::after{
+  content: "";
+  width: 60px;
+  height: 2px;
+  background-color: gold;
+  display: block;
+  margin: 8px auto 0;
+}
+section img{
+  width: 700px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+/*En la pagina de Contacto*/
+form{
+  width: 60%;
+  margin: auto;
+}
+input, textarea{
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+}
+button{
+  background-color: gold;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover{
+  background-color: gold;
+}
+/*En la pagina de personajes*/
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td{
+  padding: 10px;
+  border: 1px solid white;
+}
+th{
+  background-color: rgb(30, 30, 83);
+  color: gold;
+}
+td{
+  background-color: rgb(24, 39, 59);
+  color: white;
+}
+.personaje{
+  text-align: center;
+}
+.img-personaje{
+  width: 100px;
+  height: auto;
+  display: block;
+  margin: 0 auto 10px;
+  border-radius: 10px;
+}
+.personaje p{
+  margin: 0;
+  font-weight: bold;
+}
+/*Pagina de las casas*/
+.icono-casa{
+  width: 100px;
+  height: 100px;
+}
+/*Pagina de hechizos*/
+.tabla-hechizos{
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+.tabla-hechizos th, 
+.tabla-hechizos td{
+  padding: 10px;
+  border: 1px solid rgb(223, 223, 223);
+}
+.rojo th{
+  background-color: rgb(110, 22, 22);
+  color: white;
+}
+.rojo td{
+  background-color: rgb(35, 45, 66);
+  color: white;
+}
+.personaje{
+  text-align: center;
+}
+.img-hechizo{
+  width: 60px;
+  display: block;
+  margin: 0 auto 8px;
+}
+.morado th{
+  background-color: rgb(86, 36, 119);
+  color: white;
+}
+.morado td{
+  background-color: rgb(35, 45, 66);
+  color: white;
+}.amarillo th{
+  background-color: rgb(255, 222, 35);
+  color: black;
+}
+.amarillo td{
+  background-color: rgb(35, 45, 66);
+  color: white;
+}
+.verde th{
+  background-color: rgb(97, 129, 79);
+  color: white;
+}
+.verde td{
+  background-color: rgb(35, 45, 66);
+  color: white;
+}
+.celeste th{
+  background-color: rgb(118, 149, 163); /* celeste apagado */
+  color: white;
+}
+.celeste td {
+  background-color: rgb(35, 45, 66);
+  color: white;
+}
+.verde-oscuro th {
+  background-color: rgb(18, 77, 37);
+  color: white;
+}
+.verde-oscuro td {
+  background-color: rgb(35, 45, 66) ;
+  color: white;
+}
+/*Pagina del mapa*/
+.img-lugar{
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin: 10px auto;
+  border-radius: 10px;
+}
